@@ -323,7 +323,7 @@
     if (!dia.value) { err.textContent = 'Escolha o dia da reserva.'; dia.focus(); return; }
     err.textContent = '';
     const [y, m, d] = dia.value.split('-');
-    let msg = `Olá, Cabaña do Galo! Quero reservar uma mesa.\nNome: ${nome}\nDia: ${d}/${m}/${y}\nHorário: ${$('#rHora').value}\nPessoas: ${ppl}`;
+    let msg = `Olá, Cabaña do Gallo! Quero reservar uma mesa.\nNome: ${nome}\nDia: ${d}/${m}/${y}\nHorário: ${$('#rHora').value}\nPessoas: ${ppl}`;
     const list = plateList();
     if (list.length) msg += `\nMeu prato vai ter: ${join(list)}`;
     const obs = $('#rObs').value.trim();
